@@ -454,7 +454,7 @@ describe("import selection catalog", () => {
       files: {
         "COMPANY.md": "# Source Co",
         "README.md": "# Readme",
-        ".paperclip.yaml": "schema: paperclip/v1\n",
+        ".paperclip.yaml": "schema: arckhe-paperclip/v1\n",
         "images/company-logo.png": {
           encoding: "base64",
           data: "",

@@ -873,7 +873,7 @@ Or:
     "type": "git_worktree",
     "baseRef": "origin/main",
     "branchTemplate": "{{issue.identifier}}-{{slug}}",
-    "worktreeParentDir": ".paperclip/instances/default/worktrees/projects/{{project.id}}",
+    "worktreeParentDir": ".arckhe-paperclip/instances/default/worktrees/projects/{{project.id}}",
     "cleanupPolicy": "on_merged",
     "startDevServer": true,
     "devServerCommand": "pnpm dev",

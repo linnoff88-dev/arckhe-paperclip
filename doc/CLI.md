@@ -63,7 +63,7 @@ pnpm paperclipai issue list --data-dir ./tmp/paperclip-dev
 
 ## Context Profiles
 
-Store local defaults in `~/.paperclip/context.json`:
+Store local defaults in `~/.arckhe-paperclip/context.json`:
 
 ```sh
 pnpm paperclipai context set --api-base http://localhost:3100 --company-id <company-id>
@@ -167,13 +167,13 @@ pnpm paperclipai heartbeat run --agent-id <agent-id> [--api-base http://localhos
 
 ## Local Storage Defaults
 
-Default local instance root is `~/.paperclip/instances/default`:
+Default local instance root is `~/.arckhe-paperclip/instances/default`:
 
-- config: `~/.paperclip/instances/default/config.json`
-- embedded db: `~/.paperclip/instances/default/db`
-- logs: `~/.paperclip/instances/default/logs`
-- storage: `~/.paperclip/instances/default/data/storage`
-- secrets key: `~/.paperclip/instances/default/secrets/master.key`
+- config: `~/.arckhe-paperclip/instances/default/config.json`
+- embedded db: `~/.arckhe-paperclip/instances/default/db`
+- logs: `~/.arckhe-paperclip/instances/default/logs`
+- storage: `~/.arckhe-paperclip/instances/default/data/storage`
+- secrets key: `~/.arckhe-paperclip/instances/default/secrets/master.key`
 
 Override base home or instance with env vars:
 

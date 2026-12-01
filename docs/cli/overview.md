@@ -57,7 +57,7 @@ pnpm paperclipai context set --api-key-env-var-name PAPERCLIP_API_KEY
 export PAPERCLIP_API_KEY=...
 ```
 
-Context is stored at `~/.paperclip/context.json`.
+Context is stored at `~/.arckhe-paperclip/context.json`.
 
 ## Command Categories
 

@@ -56,7 +56,7 @@ Inside the container:
 
 ```sh
 review-checkout-pr paperclipai/paperclip 432
-cd /work/checkouts/paperclipai-paperclip/pr-432
+cd /work/checkouts/paperclipai-arckhe-paperclip/pr-432
 ```
 
 What this does:

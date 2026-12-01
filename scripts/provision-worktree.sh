@@ -21,8 +21,8 @@ if [[ ! -d "$worktree_cwd" ]]; then
 fi
 
 source_config_path="${PAPERCLIP_CONFIG:-}"
-if [[ -z "$source_config_path" && ( -e "$base_cwd/.paperclip/config.json" || -L "$base_cwd/.paperclip/config.json" ) ]]; then
-  source_config_path="$base_cwd/.paperclip/config.json"
+if [[ -z "$source_config_path" && ( -e "$base_cwd/.arckhe-paperclip/config.json" || -L "$base_cwd/.arckhe-paperclip/config.json" ) ]]; then
+  source_config_path="$base_cwd/.arckhe-paperclip/config.json"
 fi
 if [[ -z "$source_config_path" ]]; then
   source_config_path="$paperclip_home/instances/$paperclip_instance_id/config.json"
@@ -318,6 +318,6 @@ done < <(
       -type d \
       -name node_modules \
       ! -path './.git/*' \
-      ! -path './.paperclip/*' \
+      ! -path './.arckhe-paperclip/*' \
       | sed 's#^\./##'
 )

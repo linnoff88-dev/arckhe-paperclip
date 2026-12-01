@@ -181,7 +181,7 @@ function deriveManifestSkillKey(
     return `${owner}/${repo}/${slug}`;
   }
   if (sourceKind === "paperclip_bundled") {
-    return `paperclipai/paperclip/${slug}`;
+    return `paperclipai/arckhe-paperclip/${slug}`;
   }
   if (sourceType === "url" || sourceKind === "url") {
     try {
@@ -1869,7 +1869,7 @@ async function buildSkillSourceEntry(skill: CompanySkill) {
       path: `skills/${skill.slug}`,
       commit,
       trackingRef: "master",
-      url: `https://github.com/paperclipai/paperclip/tree/master/skills/${skill.slug}`,
+      url: `https://github.com/paperclipai/arckhe-paperclip/tree/master/skills/${skill.slug}`,
     };
   }
 
@@ -3220,7 +3220,7 @@ export function companyPortabilityService(db: Db, storage?: StorageService) {
     );
     files[paperclipExtensionPath] = buildYamlFile(
       {
-        schema: "paperclip/v1",
+        schema: "arckhe-paperclip/v1",
         company: stripEmptyValues({
           brandColor: company.brandColor ?? null,
           logoPath: companyLogoPath,

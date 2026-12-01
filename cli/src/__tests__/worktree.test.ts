@@ -110,7 +110,7 @@ describe("worktree helpers", () => {
   });
 
   it("rejects worktree:make names that are not safe directory/branch names", () => {
-    expect(() => resolveWorktreeMakeTargetPath("paperclip/pr-432")).toThrow(
+    expect(() => resolveWorktreeMakeTargetPath("arckhe-paperclip/pr-432")).toThrow(
       "Worktree name must contain only letters, numbers, dots, underscores, or dashes.",
     );
   });
@@ -491,7 +491,7 @@ describe("worktree helpers", () => {
       rebindWorkspaceCwd({
         sourceRepoRoot: "/Users/example/paperclip",
         targetRepoRoot: "/Users/example/paperclip-pr-432",
-        workspaceCwd: "/Users/example/paperclip/packages/db",
+        workspaceCwd: "/Users/example/arckhe-paperclip/packages/db",
       }),
     ).toBe("/Users/example/paperclip-pr-432/packages/db");
   });

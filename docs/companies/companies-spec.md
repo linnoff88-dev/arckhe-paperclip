@@ -444,7 +444,7 @@ Rules:
 Suggested Paperclip shape:
 
 ```yaml
-schema: paperclip/v1
+schema: arckhe-paperclip/v1
 agents:
   claudecoder:
     adapter:

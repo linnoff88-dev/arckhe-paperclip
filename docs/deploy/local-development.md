@@ -77,7 +77,7 @@ curl http://localhost:3100/api/companies
 To wipe local data and start fresh:
 
 ```sh
-rm -rf ~/.paperclip/instances/default/db
+rm -rf ~/.arckhe-paperclip/instances/default/db
 pnpm dev
 ```
 
@@ -85,11 +85,11 @@ pnpm dev
 
 | Data | Path |
 |------|------|
-| Config | `~/.paperclip/instances/default/config.json` |
-| Database | `~/.paperclip/instances/default/db` |
-| Storage | `~/.paperclip/instances/default/data/storage` |
-| Secrets key | `~/.paperclip/instances/default/secrets/master.key` |
-| Logs | `~/.paperclip/instances/default/logs` |
+| Config | `~/.arckhe-paperclip/instances/default/config.json` |
+| Database | `~/.arckhe-paperclip/instances/default/db` |
+| Storage | `~/.arckhe-paperclip/instances/default/data/storage` |
+| Secrets key | `~/.arckhe-paperclip/instances/default/secrets/master.key` |
+| Logs | `~/.arckhe-paperclip/instances/default/logs` |
 
 Override with environment variables:
 

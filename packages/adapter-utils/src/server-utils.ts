@@ -375,7 +375,7 @@ export async function listPaperclipSkillEntries(
     return entries
       .filter((entry) => entry.isDirectory())
       .map((entry) => ({
-        key: `paperclipai/paperclip/${entry.name}`,
+        key: `paperclipai/arckhe-paperclip/${entry.name}`,
         runtimeName: entry.name,
         source: path.join(root, entry.name),
         required: true,

@@ -97,11 +97,11 @@ pnpm paperclipai allowed-hostname my-tailscale-host
 
 | Data | Default Path |
 |------|-------------|
-| Config | `~/.paperclip/instances/default/config.json` |
-| Database | `~/.paperclip/instances/default/db` |
-| Logs | `~/.paperclip/instances/default/logs` |
-| Storage | `~/.paperclip/instances/default/data/storage` |
-| Secrets key | `~/.paperclip/instances/default/secrets/master.key` |
+| Config | `~/.arckhe-paperclip/instances/default/config.json` |
+| Database | `~/.arckhe-paperclip/instances/default/db` |
+| Logs | `~/.arckhe-paperclip/instances/default/logs` |
+| Storage | `~/.arckhe-paperclip/instances/default/data/storage` |
+| Secrets key | `~/.arckhe-paperclip/instances/default/secrets/master.key` |
 
 Override with:
 

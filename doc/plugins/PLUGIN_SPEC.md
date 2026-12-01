@@ -95,7 +95,7 @@ The first plugin system must not:
 1. Allow arbitrary plugins to override core routes or core invariants.
 2. Allow arbitrary plugins to mutate approval, auth, issue checkout, or budget enforcement logic.
 3. Allow arbitrary third-party plugins to run free-form DB migrations.
-4. Depend on project-local plugin folders such as `.paperclip/plugins`.
+4. Depend on project-local plugin folders such as `.arckhe-paperclip/plugins`.
 5. Depend on automatic install-and-execute behavior at server startup from arbitrary config files.
 
 ## 5. Terminology
@@ -228,10 +228,10 @@ Plugins live under the Paperclip instance directory.
 
 Suggested layout:
 
-- `~/.paperclip/instances/default/plugins/package.json`
-- `~/.paperclip/instances/default/plugins/node_modules/`
-- `~/.paperclip/instances/default/plugins/.cache/`
-- `~/.paperclip/instances/default/data/plugins/<plugin-id>/`
+- `~/.arckhe-paperclip/instances/default/plugins/package.json`
+- `~/.arckhe-paperclip/instances/default/plugins/node_modules/`
+- `~/.arckhe-paperclip/instances/default/plugins/.cache/`
+- `~/.arckhe-paperclip/instances/default/data/plugins/<plugin-id>/`
 
 The package install directory and the plugin data directory are separate.
 
@@ -278,7 +278,7 @@ Rules:
 
 - plugin contributions are additive by default
 - plugins may not override core routes or core actions by name collision
-- UI slot IDs are automatically namespaced by plugin ID (e.g. `@paperclip/plugin-linear:sync-health-widget`), so cross-plugin collisions are structurally impossible
+- UI slot IDs are automatically namespaced by plugin ID (e.g. `@arckhe-paperclip/plugin-linear:sync-health-widget`), so cross-plugin collisions are structurally impossible
 - if a single plugin declares duplicate slot IDs within its own manifest, the host must reject at install time
 
 ## 10. Package Contract
@@ -295,7 +295,7 @@ Suggested `package.json` keys:
 
 ```json
 {
-  "name": "@paperclip/plugin-linear",
+  "name": "@arckhe-paperclip/plugin-linear",
   "version": "0.1.0",
   "paperclipPlugin": {
     "manifest": "./dist/manifest.js",
@@ -812,7 +812,7 @@ Plugins may emit custom events using `ctx.events.emit(name, payload)`. Plugin-em
 Other plugins may subscribe to these events using the same `ctx.events.on()` API:
 
 ```ts
-ctx.events.on("plugin.@paperclip/plugin-git.push-detected", async (event) => {
+ctx.events.on("plugin.@arckhe-paperclip/plugin-git.push-detected", async (event) => {
   // react to the git plugin detecting a push
 });
 ```
@@ -1502,14 +1502,14 @@ The host should publish a starter template (`create-paperclip-plugin`) that scaf
 
 This spec directly supports the following plugin types:
 
-- `@paperclip/plugin-workspace-files`
-- `@paperclip/plugin-terminal`
-- `@paperclip/plugin-git`
-- `@paperclip/plugin-linear`
-- `@paperclip/plugin-github-issues`
-- `@paperclip/plugin-grafana`
-- `@paperclip/plugin-runtime-processes`
-- `@paperclip/plugin-stripe`
+- `@arckhe-paperclip/plugin-workspace-files`
+- `@arckhe-paperclip/plugin-terminal`
+- `@arckhe-paperclip/plugin-git`
+- `@arckhe-paperclip/plugin-linear`
+- `@arckhe-paperclip/plugin-github-issues`
+- `@arckhe-paperclip/plugin-grafana`
+- `@arckhe-paperclip/plugin-runtime-processes`
+- `@arckhe-paperclip/plugin-stripe`
 
 ## 29. Compatibility And Versioning
 

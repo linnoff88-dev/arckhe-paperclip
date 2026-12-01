@@ -15,7 +15,7 @@ if [[ "${1:-}" == "--dry" || "${1:-}" == "--dry-run" || "${1:-}" == "-n" ]]; the
 fi
 
 # Collect PIDs of node processes running from any paperclip directory.
-# Matches paths like /Users/*/paperclip/... or /Users/*/paperclip-*/...
+# Matches paths like /Users/*/arckhe-paperclip/... or /Users/*/paperclip-*/...
 # Excludes postgres-related processes.
 pids=()
 lines=()
