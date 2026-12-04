@@ -136,7 +136,7 @@ Three tiers:
 2. **Custom composites** (`ui/src/components/`) — StatusBadge, EntityRow, MetricCard, etc. These capture Paperclip-specific design language.
 3. **Page components** (`ui/src/pages/`) — Compose primitives and composites into full views.
 
-**See [references/component-index.md](references/component-index.md) for the complete component inventory with usage guidance.**
+**See [https://linnoff88-dev.github.io/arckhe-paperclip/](https://linnoff88-dev.github.io/arckhe-paperclip/) for the complete component inventory with usage guidance.**
 
 ### When to Create a New Component
 
@@ -316,7 +316,7 @@ This is the living showcase of every component and pattern in the app. It is the
 
 ## 11. Component Index
 
-**See [references/component-index.md](references/component-index.md) for the full component inventory.**
+**See [https://linnoff88-dev.github.io/arckhe-paperclip/](https://linnoff88-dev.github.io/arckhe-paperclip/) for the full component inventory.**
 
 When you create a new reusable component:
 1. Add it to the component index reference file

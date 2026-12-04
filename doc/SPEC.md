@@ -381,7 +381,7 @@ Flow:
 | -------- | ------------------------------------------------------------ |
 | Frontend | React + Vite                                                 |
 | Backend  | TypeScript + Express (REST API, not tRPC — need non-TS clients) |
-| Database | PostgreSQL (see [doc/DATABASE.md](./doc/DATABASE.md) for details — PGlite embedded for dev, Docker or hosted Supabase for production) |
+| Database | PostgreSQL (see [doc/DATABASE.md](https://linnoff88-dev.github.io/arckhe-paperclip/) for details — PGlite embedded for dev, Docker or hosted Supabase for production) |
 | Auth     | [Better Auth](https://www.better-auth.com/)                  |
 
 ### Concurrency Model: Atomic Task Checkout

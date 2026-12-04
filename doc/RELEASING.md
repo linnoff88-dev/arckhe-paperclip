@@ -56,7 +56,7 @@ Canaries only cover the first two surfaces plus an internal traceability tag.
 
 ### Canary
 
-Every push to `master` runs the canary path inside [`.github/workflows/release.yml`](../.github/workflows/release.yml).
+Every push to `master` runs the canary path inside [`.github/workflows/release.yml`](https://linnoff88-dev.github.io/arckhe-paperclip/).
 
 It:
 
@@ -75,7 +75,7 @@ npx paperclipai@canary onboard --data-dir "$(mktemp -d /tmp/paperclip-canary.XXX
 
 ### Stable
 
-Use [`.github/workflows/release.yml`](../.github/workflows/release.yml) from the Actions tab with the manual `workflow_dispatch` inputs.
+Use [`.github/workflows/release.yml`](https://linnoff88-dev.github.io/arckhe-paperclip/) from the Actions tab with the manual `workflow_dispatch` inputs.
 
 [Run the action here](https://github.com/paperclipai/arckhe-paperclip/actions/workflows/release.yml)
 

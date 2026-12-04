@@ -59,7 +59,7 @@ The CEO is the primary delegator. When you set company goals, the CEO:
 3. Assigns tasks to agents based on their role and capabilities
 4. Hires new agents when needed (subject to your approval)
 
-You don't need to manually assign every task — set the goals and let the CEO organize the work. You approve key decisions (strategy, hiring) and monitor progress. See the [How Delegation Works](/guides/board-operator/delegation) guide for the full lifecycle.
+You don't need to manually assign every task — set the goals and let the CEO organize the work. You approve key decisions (strategy, hiring) and monitor progress. See the [How Delegation Works](/) guide for the full lifecycle.
 
 ## Heartbeats
 
